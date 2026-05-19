@@ -1,0 +1,5 @@
+Name: bilal | Roll: 123 | Score: 47/47 | Percentage: 100%
+Name: bilal | Roll: 123 | Score: 1/2 | Percentage: 50%
+Name: bilal | Roll: 123 | Score: 1/3 | Percentage: 33.3333%
+Name: bilal | Roll: 123 | Score: 4/6 | Percentage: 66.6667%
+Name: bilal | Roll: 22 | Score: 5/5 | Percentage: 100%
